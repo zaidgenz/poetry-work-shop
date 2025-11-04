@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Georgia', serif;
+  background-color: #fff6f6;
+  color: #444;
+  text-align: center;
+}
+
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 80px auto;
+  background-color: #f5f0eb;
+  border: 1px solid #d2c8bd;
+  padding: 70px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  font-size: 2em;
+  color: #607a8c;
+  display: inline-block;
+  padding: 10px 20px;
+  margin-bottom: 10px;
+  background-color: #f9f6f1;
+  border: 8px solid transparent;
+  border-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHdS0yatFbX4UYl4e8qzsgozyicPbeej1eVg&s");
+  border-image-slice: 30;
+}
+
+header p {
+  font-size: 0.95em;
+  color: #6c6c6c;
+  margin-bottom: 30px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  justify-items: center;
+}
+
+.card {
+  background-color: #f8f3ed;
+  border: 1px solid #d5cbbc;
+  padding: 10px;
+  transition: transform 0.2s ease-in-out;
+  width: 100%;
+  max-width: 240px;
+}
+
+/* .card:hover {
+  transform: scale(1.03);
+} */
+
+.card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid #ccc;}
+  
+
+.card p {
+  font-size: 1px;
+  color: #555;
+  margin-top: 8px;
+}
